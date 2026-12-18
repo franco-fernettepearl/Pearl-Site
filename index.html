@@ -836,8 +836,12 @@
     <section id="view-portfolio" class="view-section space-y-12">
       <!-- Profile Hero -->
       <div class="glass-card flex flex-col items-start gap-7 p-6 sm:flex-row sm:items-center sm:p-9">
-        <div class="flex h-28 w-28 shrink-0 items-center justify-center rounded-3xl border border-[rgba(228,195,207,0.4)] bg-gradient-to-br from-[#2B2127] via-[#1B171D] to-[#141115] shadow-inner">
-          <span class="text-chrome-grad text-4xl font-bold tracking-wider">FP</span>
+        <div class="h-28 w-28 shrink-0 overflow-hidden rounded-3xl border border-[rgba(228,195,207,0.4)] bg-gradient-to-br from-[#2B2127] via-[#1B171D] to-[#141115] shadow-inner">
+        <img
+            src="images/pic_me1.jpg"
+            alt="Fernette Pearl M. Franco"
+            class="h-full w-full object-cover"
+        />
         </div>
         <div class="space-y-2.5">
           <p class="font-mono text-[11px] uppercase tracking-widest text-mauve">Pearly Portfolio.html · Profile</p>
@@ -904,59 +908,6 @@
             <h3 class="text-base font-semibold text-pearl">STEM Senior High School — Marian College of Baliuag, Inc.</h3>
             <p class="text-sm text-secondary">Specializing in Science, Technology, Engineering, and Mathematics. Valedictorian.</p>
           </div>
-        </div>
-      </div>
-
-      <!-- Creative & Visual Lab Gallery -->
-      <div class="space-y-5">
-        <div class="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p class="font-mono text-[11px] uppercase tracking-widest text-mauve">Creative &amp; Visual Lab</p>
-            <h2 class="mt-1 text-2xl font-bold tracking-tight text-pearl">Selected Visuals</h2>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <button type="button" onclick="filterVisuals('all', this)" class="visual-pill filter-pill active rounded-full px-3.5 py-1 font-mono text-[11px]">All</button>
-            <button type="button" onclick="filterVisuals('vector', this)" class="visual-pill filter-pill rounded-full px-3.5 py-1 font-mono text-[11px]">2D Vector &amp; Logos</button>
-            <button type="button" onclick="filterVisuals('photo', this)" class="visual-pill filter-pill rounded-full px-3.5 py-1 font-mono text-[11px]">Photography</button>
-            <button type="button" onclick="filterVisuals('edit', this)" class="visual-pill filter-pill rounded-full px-3.5 py-1 font-mono text-[11px]">Digital Edits</button>
-          </div>
-        </div>
-
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <button type="button" onclick="openLightbox('Octagonal FP Monogram', '2D Vector & Logos · Flat geometric identity mark crafted for Pearl-Site.')" class="visual-card glass-card group p-4 text-left" data-vcat="vector">
-            <div class="flex aspect-[4/3] items-center justify-center rounded-xl border border-[rgba(201,150,168,0.18)] bg-[#141115]">
-              <svg class="h-24 w-24 transition-transform duration-300 group-hover:scale-110" viewBox="0 0 80 80" fill="none">
-                <polygon points="24,4 56,4 76,24 76,56 56,76 24,76 4,56 4,24" stroke="#E4C3CF" stroke-width="2" fill="rgba(201,150,168,0.08)"/>
-                <text x="40" y="48" text-anchor="middle" fill="#F2ECEF" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">FP</text>
-              </svg>
-            </div>
-            <p class="mt-3 text-sm font-semibold text-pearl">Octagonal FP Monogram</p>
-            <p class="font-mono text-[10px] text-subtle">2D Vector &amp; Logos</p>
-          </button>
-
-          <button type="button" onclick="openLightbox('Architectural Silhouette Study', 'Photography · High-contrast framing emphasizing lines and negative space.')" class="visual-card glass-card group p-4 text-left" data-vcat="photo">
-            <div class="flex aspect-[4/3] items-center justify-center rounded-xl border border-[rgba(201,150,168,0.18)] bg-[#141115]">
-              <svg class="h-full w-full p-5 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 180 120" fill="none">
-                <rect x="20" y="16" width="52" height="90" fill="#C996A8" fill-opacity="0.18"/>
-                <rect x="82" y="34" width="38" height="72" fill="#F2ECEF" fill-opacity="0.12"/>
-                <rect x="128" y="8" width="32" height="98" fill="#E4C3CF" fill-opacity="0.22"/>
-              </svg>
-            </div>
-            <p class="mt-3 text-sm font-semibold text-pearl">Architectural Silhouette Study</p>
-            <p class="font-mono text-[10px] text-subtle">Photography</p>
-          </button>
-
-          <button type="button" onclick="openLightbox('Rose-Chrome Editorial Composite', 'Digital Edits · Minimalist tonal grading in plum-obsidian and muted mauve.')" class="visual-card glass-card group p-4 text-left" data-vcat="edit">
-            <div class="flex aspect-[4/3] items-center justify-center rounded-xl border border-[rgba(201,150,168,0.18)] bg-[#141115]">
-              <svg class="h-full w-full p-5 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 180 120" fill="none">
-                <circle cx="90" cy="60" r="40" stroke="#E4C3CF" stroke-width="1.5" stroke-opacity="0.6"/>
-                <circle cx="90" cy="60" r="24" fill="#C996A8" fill-opacity="0.25"/>
-                <line x1="20" y1="60" x2="160" y2="60" stroke="#F2ECEF" stroke-opacity="0.25"/>
-              </svg>
-            </div>
-            <p class="mt-3 text-sm font-semibold text-pearl">Rose-Chrome Editorial Composite</p>
-            <p class="font-mono text-[10px] text-subtle">Digital Edits</p>
-          </button>
         </div>
       </div>
     </section>
